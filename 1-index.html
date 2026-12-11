@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lentswe Plumbing — 24 hour plumbers in Soweto and Joburg South</title>
+<meta name="description" content="Demo website for a fictional Johannesburg plumbing business. Burst pipes, geysers, blocked drains. 24 hours, one callout fee.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#071219">
+<meta property="og:title" content="Lentswe Plumbing — demo website">
+<meta property="og:description" content="A fictional plumber in Soweto, built as a demonstration of a scroll-layer website.">
+<meta property="og:image" content="scene1.webp">
+<link rel="preload" href="serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="scene1.webp">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="demostrip">
+  <span class="demostrip__dot" aria-hidden="true"></span>
+  <span class="demostrip__short">Demo site · fictional business · sample content</span>
+  <span class="demostrip__long">Demo site — Lentswe Plumbing is a fictional business. Sample content, no real bookings.</span>
+</div>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top">
+    <span class="nav__mark">Lentswe</span>
+    <span class="nav__sub">Plumbing</span>
+  </a>
+  <div class="nav__right">
+    <span class="nav__hours">24 hours · Soweto &amp; Joburg South</span>
+    <button class="btn btn--sm" type="button" data-open-book>Book a callout</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ scroll scene ============ -->
+  <section class="scene" id="scene" aria-label="Burst pipe at two in the morning">
+    <div class="stage" id="stage">
+
+      <div class="layer" data-scene="1">
+        <img class="layer__img" src="scene1.webp" alt="A plumber's hands on the pipework inside a kitchen cabinet, lit by a blue work light" fetchpriority="high">
+        <div class="layer__shade layer__shade--cool"></div>
+      </div>
+
+      <div class="layer" data-scene="2">
+        <img class="layer__img" src="scene2.webp" alt="A hand reaching into a cabinet to close a leaking joint" loading="lazy">
+        <div class="layer__shade layer__shade--cool"></div>
+      </div>
+
+      <div class="layer" data-scene="3">
+        <img class="layer__img" src="scene3.webp" alt="A clean black tap over a white basin with blue tiles behind" loading="lazy">
+        <div class="layer__shade layer__shade--warm"></div>
+      </div>
+
+      <img class="water" id="water" src="droplets.webp" alt="" aria-hidden="true" loading="lazy">
+
+      <div class="wipe" id="wipe" aria-hidden="true"></div>
+
+      <div class="copy copy--1" data-copy="1">
+        <p class="eyebrow">Soweto · Joburg South · 24 hours</p>
+        <h1 class="display">2:04&nbsp;AM.<br>Water everywhere.</h1>
+        <p class="lede">Burst pipes, blocked drains, dead geysers. One callout fee, quoted before we start. No after-hours surprise.</p>
+        <div class="copy__actions">
+          <button class="btn" type="button" data-open-book>Book a callout</button>
+          <a class="btn btn--ghost" href="#services">What we fix</a>
+        </div>
+      </div>
+
+      <div class="copy copy--2" data-copy="2">
+        <p class="eyebrow">Average arrival</p>
+        <h2 class="display">38 minutes,<br>then it stops.</h2>
+        <p class="lede">We carry the fittings for a standard 15&nbsp;mm and 22&nbsp;mm line, so most leaks are closed on the first visit.</p>
+      </div>
+
+      <div class="copy copy--3" data-copy="3">
+        <p class="eyebrow">The part you remember</p>
+        <h2 class="display">Dry by<br>sunrise.</h2>
+        <p class="lede">Water off, floor mopped, old parts taken away. Twelve months on our workmanship.</p>
+        <div class="copy__actions">
+          <button class="btn" type="button" data-open-book>Book a callout</button>
+          <a class="btn btn--ghost" href="#pick">See callout prices</a>
+        </div>
+      </div>
+
+      <div class="scrollhint" id="scrollhint" aria-hidden="true">
+        <span>Scroll</span><i></i>
+      </div>
+
+      <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+    </div>
+  </section>
+
+  <!-- ============ areas ============ -->
+  <section class="areas" aria-label="Areas covered">
+    <p class="areas__label">On the road in</p>
+    <ul class="areas__list">
+      <li>Orlando</li><li>Diepkloof</li><li>Protea Glen</li><li>Meadowlands</li><li>Pimville</li>
+      <li>Roodepoort</li><li>Lenasia</li><li>Eldorado Park</li><li>Kibler Park</li><li>Mondeor</li>
+    </ul>
+  </section>
+
+  <!-- ============ services ============ -->
+  <section class="services" id="services">
+    <div class="services__head">
+      <p class="eyebrow">What we fix</p>
+      <h2 class="h2">The six calls we get<br>every week.</h2>
+      <p class="body">Residential and small commercial. Everything below is priced as a callout plus parts, and you hear the number before a spanner comes out.</p>
+    </div>
+    <ol class="services__list">
+      <li class="service">
+        <span class="service__n">01</span>
+        <div class="service__body">
+          <h3>Burst pipes &amp; leaks</h3>
+          <p>Copper, PEX and old galvanised line. We isolate the feed, cut out the failed section and leave the wall ready to patch.</p>
+        </div>
+        <span class="service__price">from R950</span>
+      </li>
+      <li class="service">
+        <span class="service__n">02</span>
+        <div class="service__body">
+          <h3>Geysers</h3>
+          <p>Repairs, replacements and heat-pump installs. Old unit drained, removed and taken away the same day.</p>
+        </div>
+        <span class="service__price">from R6&nbsp;800</span>
+      </li>
+      <li class="service">
+        <span class="service__n">03</span>
+        <div class="service__body">
+          <h3>Blocked drains</h3>
+          <p>Kitchen, bathroom and main line. Machine rodding first, camera inspection if it keeps coming back.</p>
+        </div>
+        <span class="service__price">from R750</span>
+      </li>
+      <li class="service">
+        <span class="service__n">04</span>
+        <div class="service__body">
+          <h3>Taps, toilets &amp; valves</h3>
+          <p>Dripping mixers, running cisterns, seized stopcocks. Most of these are a same-visit fix with parts on the van.</p>
+        </div>
+        <span class="service__price">from R450</span>
+      </li>
+      <li class="service">
+        <span class="service__n">05</span>
+        <div class="service__body">
+          <h3>Leak detection</h3>
+          <p>High water bill with nothing visible? Acoustic and thermal detection before anything gets broken open.</p>
+        </div>
+        <span class="service__price">from R1&nbsp;200</span>
+      </li>
+      <li class="service">
+        <span class="service__n">06</span>
+        <div class="service__body">
+          <h3>Bathroom refits</h3>
+          <p>Strip and refit, waterproofing to the last tile. Quoted per room after a site visit.</p>
+        </div>
+        <span class="service__price">quoted</span>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ pick your callout ============ -->
+  <section class="pick" id="pick">
+    <div class="pick__media">
+      <img src="detail-valve.webp" alt="A worn brass gate valve with a drip hanging from the spout" loading="lazy">
+      <p class="pick__caption">The same valve, four winters too old.</p>
+    </div>
+
+    <div class="pick__panel">
+      <p class="eyebrow">Pick your callout</p>
+      <h2 class="h2">Three ways this<br>usually goes.</h2>
+
+      <div class="chips" role="radiogroup" aria-label="Type of callout">
+        <button class="chip is-on" type="button" role="radio" aria-checked="true" data-opt="leak">Leak or drip</button>
+        <button class="chip" type="button" role="radio" aria-checked="false" data-opt="burst">Burst pipe</button>
+        <button class="chip" type="button" role="radio" aria-checked="false" data-opt="geyser">Geyser</button>
+      </div>
+
+      <p class="pick__desc" id="pickdesc">One fitting, one visit. Most of these are under an hour, and the callout comes off the bill if you go ahead.</p>
+
+      <div class="sizes" role="radiogroup" aria-label="Time of day">
+        <button class="size is-on" type="button" role="radio" aria-checked="true" data-when="std">
+          <span class="size__label">Standard</span>
+          <span class="size__sub">07:00 – 17:00</span>
+          <span class="size__price" id="pricestd">R450</span>
+        </button>
+        <button class="size" type="button" role="radio" aria-checked="false" data-when="night">
+          <span class="size__label">After hours</span>
+          <span class="size__sub">17:00 – 07:00</span>
+          <span class="size__price" id="pricenight">R700</span>
+        </button>
+      </div>
+
+      <button class="btn btn--wide" type="button" data-open-book id="bookbtn">Book this callout — R450</button>
+      <p class="pick__fine">Callout fee is fixed. Parts and labour quoted on site, before work starts.</p>
+    </div>
+  </section>
+
+  <!-- ============ how it works ============ -->
+  <section class="how">
+    <p class="eyebrow">How a callout runs</p>
+    <div class="how__grid">
+      <article class="step">
+        <span class="step__n">1</span>
+        <h3>Send the address and a photo</h3>
+        <p>WhatsApp is fastest. A photo of the leak saves us a trip back for a part.</p>
+      </article>
+      <article class="step">
+        <span class="step__n">2</span>
+        <h3>We confirm a window and the fee</h3>
+        <p>You get a time, the callout price and the name of the plumber coming.</p>
+      </article>
+      <article class="step">
+        <span class="step__n">3</span>
+        <h3>Fixed, cleaned, paid on completion</h3>
+        <p>Card, EFT or cash once you have seen the repair hold. No deposit on a standard callout.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ questions ============ -->
+  <section class="faq">
+    <div class="faq__head">
+      <p class="eyebrow">Questions</p>
+      <h2 class="h2">The ones we<br>get asked most.</h2>
+      <p class="body">Anything else, ask on the phone before you book. We would rather talk you out of a callout than charge for one you did not need.</p>
+    </div>
+    <div class="faq__list">
+      <details class="q" open>
+        <summary>Do you charge a callout fee?</summary>
+        <p>Yes. R450 in hours, R700 after hours, and it comes off the repair if you go ahead with the work.</p>
+      </details>
+      <details class="q">
+        <summary>How fast can you get here?</summary>
+        <p>Most of Soweto and Joburg South within the hour, day or night. Outlying areas get a window when you book.</p>
+      </details>
+      <details class="q">
+        <summary>Do you work on a Sunday or a public holiday?</summary>
+        <p>Yes, at the after-hours rate. Same number, no answering service.</p>
+      </details>
+      <details class="q">
+        <summary>Which areas do you cover?</summary>
+        <p>Orlando, Diepkloof, Protea Glen, Meadowlands, Pimville, Roodepoort, Lenasia, Eldorado Park, Kibler Park and Mondeor.</p>
+      </details>
+      <details class="q">
+        <summary>How do I pay?</summary>
+        <p>Card, EFT or cash on completion. No deposit for a standard callout; geyser replacements take a parts deposit.</p>
+      </details>
+      <details class="q">
+        <summary>Is the work guaranteed?</summary>
+        <p>Twelve months on our workmanship and on any fittings we supply. Parts you supply carry their own warranty.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ closing ============ -->
+  <section class="close">
+    <div class="close__media">
+      <img class="close__img" src="detail-sink.webp" alt="A black kitchen tap over a white sink by a window" loading="lazy">
+      <img class="close__tap" src="tap.webp" alt="" aria-hidden="true" loading="lazy">
+    </div>
+    <div class="close__inner">
+      <h2 class="display display--lg">Water off.<br>Sorted.</h2>
+      <button class="btn btn--lg" type="button" data-open-book>Book a callout</button>
+      <p class="close__fine">24 hours · Soweto, Roodepoort, Lenasia, Joburg South</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__top">
+    <div class="foot__brand">
+      <span class="nav__mark">Lentswe</span>
+      <span class="nav__sub">Plumbing</span>
+    </div>
+    <p class="foot__note"><strong>This is a demo.</strong> Lentswe Plumbing is a fictional business made to demonstrate a scroll-layer website. There is no phone line, no booking, no real price list and no service behind this page. Nothing here is an offer.</p>
+  </div>
+  <div class="foot__bottom">
+    <p>Photography from <a href="https://unsplash.com/license" rel="noopener">Unsplash</a>, used under the Unsplash licence. Type: Instrument Serif and Inter, both SIL Open Font License.</p>
+    <p>Built December 2026 as a demonstration.</p>
+  </div>
+</footer>
+
+<dialog class="book" id="book">
+  <button class="book__x" type="button" data-close-book aria-label="Close">×</button>
+  <p class="eyebrow">Demo</p>
+  <h2 class="h2 h2--sm" id="booktitle">This booking is not real</h2>
+  <p class="body" id="bookbody">On a live site this button would open a booking form: your address, a photo of the leak, and a time window. Nothing has been sent and nothing has been booked.</p>
+  <dl class="book__summary">
+    <div><dt>Callout</dt><dd id="sumtype">Leak or drip</dd></div>
+    <div><dt>When</dt><dd id="sumwhen">Standard, 07:00 – 17:00</dd></div>
+    <div><dt>Callout fee</dt><dd id="sumprice">R450</dd></div>
+  </dl>
+  <button class="btn btn--wide" type="button" data-close-book>Close</button>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>
